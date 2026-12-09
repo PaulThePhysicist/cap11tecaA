@@ -1,0 +1,231 @@
+{
+  "chrome": "157.0.8103.79",
+  "viewport": [
+    1366,
+    768
+  ],
+  "solo_modelos": false,
+  "vinculos_distintos": 330,
+  "pruebas": [
+    {
+      "prueba": "Pantalla completa, índice y salida",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Índice móvil a 390 × 844, selección y cierre con Escape",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Ruta directa y pestaña · inicio",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Ruta directa y pestaña · 11-1",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Ruta directa y pestaña · 11-2",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Ruta directa y pestaña · 11-3",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Ruta directa y pestaña · 11-4",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Ruta directa y pestaña · 11-5",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Ruta directa y pestaña · 11-6",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Ruta directa y pestaña · 11-7",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Ruta directa y pestaña · 11-7a",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Ruta directa y pestaña · 11-7b",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Ruta directa y pestaña · 11-8",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Rueda sobre canvas y zona lateral permite desplazar el documento",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Rotación por arrastre y flechas; zoom por botones y teclado; reinicio exacto del dibujo",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Cinco orbitales, selección inversa del nivel, distorsión, geometrías y signo",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Derivación de P, D y F; valor propio, tabla y matrices de 3, 5 y 7 filas",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Predicción y revelación, regresar a la sección conserva orbital, giro y zoom",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "11-1 · nueve ocupaciones, niveles J, campo y predicción",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "11-2 · simetrías, regímenes, escala interactiva, derivación y reinicio",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "11-6 · extremos de orientación, controles de campo, tensor, triplete y pasos",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "11-7 · todos los casos, transiciones, parámetros y pistas",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "11-7a · todos los casos, transiciones, parámetros y pistas",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "11-7b · todos los casos, transiciones, parámetros y pistas",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "11-8 · fe | selecciones, botones, medidas y espectro incógnita",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "11-8 · mn | selecciones, botones, medidas y espectro incógnita",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Espectros · reinicio y estado al regresar",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Atlas · 25 ampliaciones verificadas, cierre por teclado/botón y filtros",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Contenido y destinos de lectura · inicio/lectura",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Contenido y destinos de lectura · 11-1/lectura",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Contenido y destinos de lectura · 11-2/lectura",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Contenido y destinos de lectura · 11-3/lectura",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Contenido y destinos de lectura · 11-4/lectura",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Contenido y destinos de lectura · 11-5/lectura",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Contenido y destinos de lectura · 11-6/lectura",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Contenido y destinos de lectura · 11-7/lectura",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Contenido y destinos de lectura · 11-7a/lectura",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Contenido y destinos de lectura · 11-7b/lectura",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Contenido y destinos de lectura · 11-8/lectura",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Contenido y destinos de lectura · problemas",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Contenido y destinos de lectura · cobertura",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Enlaces internos encontrados en clase, matriz y atlas",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "13 problemas con ancla directa, pistas controlables y figura 11-25",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Archivos locales de los vínculos recorridos",
+      "superada": true,
+      "detalle": ""
+    }
+  ]
+}

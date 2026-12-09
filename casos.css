@@ -1,0 +1,83 @@
+.c11-lab {
+  --c11-ink:#183844;
+  --c11-muted:#45616b;
+  --c11-blue:#205769;
+  --c11-copper:#a74424;
+  color:var(--c11-ink);
+  font-size:1.06rem;
+  line-height:1.55;
+}
+.c11-lab header,.c11-ask,.c11-links {display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
+.c11-lab header {justify-content:space-between;margin:0 0 1.3rem}
+.c11-lab h3 {font:500 clamp(1.55rem,3.1vw,2.6rem)/1.12 Georgia,serif;margin:0;color:var(--c11-ink)}
+.c11-lab button,.c11-lab select {background:white;color:var(--c11-ink);border:1px solid #a5b8ba;border-radius:.4rem;font:inherit;padding:.45rem .8rem;min-height:2.65rem}
+.c11-lab button {cursor:pointer}
+.c11-lab button:hover,.c11-lab select:hover {border-color:var(--c11-blue);background:#f2f7f6}
+.c11-lab :focus-visible {outline:3px solid #bd612e;outline-offset:3px}
+.c11-controls {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(14.5rem,100%),1fr));gap:.8rem 1.25rem;margin-bottom:1.3rem;padding:.9rem 1.1rem;background:#edf3f2;border-radius:.55rem}
+.c11-control {display:grid;align-content:center;gap:.4rem;color:#294954;font-size:1rem;font-weight:600}
+.c11-control input {width:100%;min-height:2.2rem;accent-color:#995031;cursor:pointer}
+.c11-control select {width:100%;min-width:0}
+.c11-grid {display:grid;grid-template-columns:minmax(0,1.32fr) minmax(0,.92fr);gap:1.1rem;align-items:start}
+.c11-layout {display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:1.1rem;align-items:start}
+.c11-3d-wrap {height:320px;position:sticky;top:16px}
+.c11-3d-canvas {width:100%;height:100%;display:block}
+.c11-paper,.c11-original {margin:0;padding:1rem;background:#fff;color:#23434b;border:1px solid #cbd6d5;border-radius:.6rem}
+.c11-paper figcaption,.c11-original figcaption {font-size:1rem;line-height:1.4;margin-top:.7rem;color:var(--c11-muted)}
+.c11-lab .c11-plot {display:block;width:100%;height:auto;max-height:28rem;overflow:hidden;background:white}
+.c11-plot text {font:17px system-ui,sans-serif;fill:#223f48}
+.c11-axis {stroke:#627d83;stroke-width:1.4}
+.c11-grid line.c11-grid {stroke:#d4dedf;stroke-width:1;display:initial}
+.c11-trace,.c11-level-on {stroke:var(--c11-blue);stroke-width:3;fill:none}
+.c11-level {stroke:#79939a;stroke-width:1.8}
+.c11-cursor {stroke:var(--c11-copper);stroke-width:1.5;stroke-dasharray:5 3}
+.c11-transition {stroke:var(--c11-copper);stroke-width:4.5}
+.c11-stat {padding:.45rem 0 .65rem;border-bottom:1px solid #d2dfdf}
+.c11-stat span,.c11-stat strong {display:block}
+.c11-stat span {color:var(--c11-muted);font-size:1rem}
+.c11-stat strong {font:500 clamp(1.45rem,2.4vw,2.05rem)/1.25 Georgia,serif;font-variant-numeric:tabular-nums}
+.c11-side p,.c11-lab .c11-result {margin:.85rem 0}
+.c11-ask {border-top:1px solid #c7d4d6;padding:.75rem 0 0;gap:.4rem;align-items:start;flex-direction:column}
+.c11-ask p {margin:0 0 .2rem;font-weight:600}
+.c11-ask button {background:var(--c11-ink);border-color:var(--c11-ink);color:white}
+.c11-ask button:hover {background:#285669;color:white}
+.c11-result {padding:.75rem 1rem;background:#edf4f3;border-left:3px solid var(--c11-blue)}
+.c11-occupation>div {display:flex;align-items:center;gap:.35rem;margin:.4rem 0}
+.c11-occupation b {min-width:2.2rem}
+.c11-box {width:2.25rem;text-align:center;border-bottom:2px solid var(--c11-blue);font-size:1.25rem;font-weight:600;line-height:1.15}
+.c11-lab .c11-sub {font-weight:650;margin:0;color:var(--c11-blue)}
+.c11-original {margin-top:1.1rem}
+.c11-original img {display:block;max-height:22rem;max-width:100%;width:auto;margin:auto}
+.c11-lab a {color:#18576d;text-decoration:underline;text-underline-offset:.16em}
+.c11-links {margin-top:1rem}
+@media(max-width:1060px){.c11-layout{grid-template-columns:1fr}.c11-3d-wrap{position:static;height:270px}}
+@media(max-width:800px){.c11-grid{grid-template-columns:1fr}.c11-lab .c11-plot{max-height:27rem}.c11-paper,.c11-original{padding:.75rem}}
+/* Cockpit minimalista (Fase 2) */
+.c11-toolbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.45rem .8rem;margin:0 0 .55rem;padding:.42rem .75rem;background:#edf3f2;border:1px solid #cad6d5;border-radius:.55rem}
+.c11-lab .c11-toolbar .c11-controls{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem .9rem;margin:0;padding:0;background:transparent;flex:1 1 auto}
+.c11-lab .c11-control{display:flex;flex-direction:row;align-items:center;gap:.4rem;font-size:.84rem;white-space:nowrap}
+.c11-lab .c11-control select{width:auto;min-height:2rem;padding:.24rem 1.8rem .24rem .5rem;font-size:.86rem}
+.c11-lab .c11-control input{width:9rem;min-height:1.45rem}
+.c11-lab .c11-toolbar button{min-height:2rem;padding:.26rem .68rem;font-size:.83rem}
+.c11-layout{grid-template-columns:minmax(0,1.55fr) minmax(320px,.95fr);gap:.7rem;align-items:stretch}
+.m3d-stage.c11-3d-wrap,.c11-3d-wrap{height:clamp(390px,calc(100dvh - 180px),680px);position:relative;top:auto}
+.projecting .m3d-stage.c11-3d-wrap,.projecting .c11-3d-wrap{height:clamp(405px,calc(100dvh - 178px),720px);position:relative;top:auto}
+.c11-grid{grid-template-columns:minmax(0,1fr);gap:.4rem}
+.c11-paper{padding:.44rem .68rem}
+.c11-paper figcaption,.c11-original figcaption{margin-top:.22rem;font-size:.79rem}
+.c11-lab .c11-plot{max-height:clamp(280px,calc(100dvh - 285px),580px)}
+.projecting .c11-lab .c11-plot{max-height:clamp(280px,calc(100dvh - 275px),610px)}
+.c11-paper-double .c11-plot:first-of-type{max-height:clamp(185px,calc(100dvh - 365px),430px)}
+.c11-paper-double .c11-plot:last-of-type{max-height:clamp(70px,12vh,145px)}
+.c11-side{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .85rem;padding:.4rem .7rem;background:#f4f8f7;border:1px solid #cbd6d5;border-radius:.55rem}
+.c11-stat{padding:0 .8rem 0 0;border-bottom:0;border-right:1px solid #cddad9}
+.c11-stat span{font-size:.76rem}
+.c11-stat strong{font-size:1.1rem}
+.c11-ask{border-top:0;padding:0;flex-direction:row;align-items:center;gap:.5rem}
+.c11-ask button{min-height:1.9rem;padding:.22rem .65rem;font-size:.82rem}
+.c11-qprompt{margin:0;font-size:.85rem;font-weight:600}
+.c11-result{flex:1 1 100%;margin:.2rem 0 0;padding:.45rem .7rem;font-size:.88rem}
+.c11-drawers{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.38rem}
+.c11-drawers details{flex:1 1 280px;background:#f5f8f7;border:1px solid #cbd6d5;border-radius:.5rem;padding:.28rem .68rem}
+.c11-drawers summary{cursor:pointer;font-size:.82rem;font-weight:650;color:#1b4552}
+@media(max-width:980px){.c11-layout{grid-template-columns:1fr}.m3d-stage.c11-3d-wrap,.c11-3d-wrap{height:300px}.c11-lab .c11-control{white-space:normal}}

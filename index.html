@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#112e3a">
+  <title>Atlas ESR · Iones de metales de transición I</title>
+  <link rel="stylesheet" href="aula.css"><link rel="stylesheet" href="fuente/lectura.css">
+  <link rel="stylesheet" href="orbital.css"><link rel="stylesheet" href="espin.css">
+  <link rel="stylesheet" href="casos.css"><link rel="stylesheet" href="espectros.css">
+  <script defer src="vendor/three.bundle.js"></script><script defer src="motor3d.js"></script>
+  <script defer src="fuente/lectura.js"></script><script defer src="orbital.js"></script>
+  <script defer src="espin.js"></script><script defer src="casos.js"></script>
+  <link rel="stylesheet" href="problemas.css">
+  <script defer src="espectros.js"></script><script defer src="problemas.js"></script><script defer src="aula.js"></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <aside id="rail" aria-label="Índice del capítulo">
+    <a class="brand" href="#inicio" aria-label="Atlas ESR, inicio"><span class="brandmark" aria-hidden="true"><svg viewBox="0 0 38 38"><path d="M2 20h6l4-5 4 14 5-24 4 28 4-15 2 2h5"/></svg></span><span>Atlas <b>ESR</b></span></a>
+    <div class="railbook"><span class="overline">Wertz &amp; Bolton</span><strong>Capítulo 11</strong></div>
+    <nav id="indexNav"></nav>
+    <div class="teacher"><span class="avatar" aria-hidden="true">OA</span><span><strong>Ovidio Almanza</strong><small>Técnicas de Caracterización A</small></span></div>
+  </aside>
+  <button id="veil" aria-label="Cerrar índice" hidden></button>
+  <div class="workspace">
+    <header class="topbar">
+      <button id="menu" class="iconbtn" aria-label="Abrir índice" aria-controls="rail" aria-expanded="false"></button>
+      <div class="breadcrumbs"><span class="crumbIcon"></span><span>Aula de espectroscopía</span><i>/</i><strong id="crumb">Capítulo 11</strong></div>
+      <button class="projection" id="projector" aria-pressed="false"><span></span><b>Proyectar</b></button>
+    </header>
+    <main id="contenido" tabindex="-1"></main>
+    <footer class="foot"><span>Atlas ESR · Técnicas de Caracterización A</span><a href="#cobertura">Matriz de cobertura</a></footer>
+  </div>
+  <dialog id="figureDialog" aria-labelledby="dialogTitle"><header><strong id="dialogTitle"></strong><button id="closeFigure" class="softbtn">Cerrar</button></header><div class="enlarged"><img id="dialogFigure" alt=""></div><p id="dialogCaption"></p></dialog>
+  <dialog id="folio" aria-labelledby="folio-title">
+    <header><strong id="folio-title">Original de Wertz y Bolton</strong><button class="softbtn" id="folio-close">Cerrar</button></header>
+    <div class="folio-tools"><button class="softbtn" id="folio-back" aria-label="Página anterior">Anterior</button>
+      <label>Pág. <select id="folio-page" aria-label="Página impresa del libro"></select></label>
+      <button class="softbtn" id="folio-next" aria-label="Página siguiente">Siguiente</button>
+      <label>Zoom <select id="folio-zoom"><option value="1">100 %</option><option value="1.35">135 %</option><option value="1.75">175 %</option><option value="2.25">225 %</option></select></label>
+      <a id="folio-pdf" target="_blank" rel="noopener">Abrir PDF</a></div>
+    <div class="folio-sheet"><img id="folio-img" alt=""></div>
+  </dialog>
+  <noscript>Activa JavaScript para usar las demostraciones. Puedes abrir el PDF original en la carpeta capitulos_pdf.</noscript>
+</body></html>

@@ -1,0 +1,91 @@
+{
+  "chrome": "157.0.8103.79",
+  "viewport": [
+    1366,
+    768
+  ],
+  "solo_modelos": false,
+  "vinculos_distintos": 329,
+  "pruebas": [
+    {
+      "prueba": "Contenido y destinos de lectura · inicio/lectura",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Contenido y destinos de lectura · 11-1/lectura",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Contenido y destinos de lectura · 11-2/lectura",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Contenido y destinos de lectura · 11-3/lectura",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Contenido y destinos de lectura · 11-4/lectura",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Contenido y destinos de lectura · 11-5/lectura",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Contenido y destinos de lectura · 11-6/lectura",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Contenido y destinos de lectura · 11-7/lectura",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Contenido y destinos de lectura · 11-7a/lectura",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Contenido y destinos de lectura · 11-7b/lectura",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Contenido y destinos de lectura · 11-8/lectura",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Contenido y destinos de lectura · problemas",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Contenido y destinos de lectura · cobertura",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Enlaces internos encontrados en clase, matriz y atlas",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "13 problemas con ancla directa, pistas controlables y figura 11-25",
+      "superada": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Archivos locales de los vínculos recorridos",
+      "superada": true,
+      "detalle": ""
+    }
+  ]
+}
