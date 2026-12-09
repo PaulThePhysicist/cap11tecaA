@@ -1,7 +1,7 @@
 "use strict";
 (() => {
   const $ = (selector, root = document) => root.querySelector(selector);
-  const original = "../capitulos_pdf/11_Capitulo_11_Transition_Metal_Ions_I.pdf";
+  const original = "capitulos_pdf/11_Capitulo_11_Transition_Metal_Ions_I.pdf";
   const icons = {
     book:'<path d="M3 4.5c3-.9 6-.5 9 1.3 3-1.8 6-2.2 9-1.3v14c-3-.9-6-.5-9 1.3-3-1.8-6-2.2-9-1.3zM12 6v14"/>',
     home:'<path d="m3 11 9-8 9 8M5 10v10h5v-6h4v6h5V10"/>',
@@ -34,7 +34,7 @@
     "Coordinación octaédrica y distorsión axial","Desdoblamiento de un término P","Orientación de los cinco orbitales d","Desdoblamiento de un término D","Orbitales d en un tetraedro","Desdoblamiento de un término F","Configuraciones de alto y bajo espín","Diagrama de Tanabe–Sugano para d⁴","Diagrama d⁸ y absorción óptica de Cu³⁺","Ag²⁺ en ácido nítrico congelado","Niveles de un ion d⁸ octaédrico","Resonancia de Ni²⁺ en MgO","Resonancia de Ti²⁺ en ZnS","Niveles d⁸ con distorsión tetragonal","Resonancia de Cu³⁺ en Al₂O₃","Diagrama de Tanabe–Sugano para d³","Resonancia de Cr³⁺ en MgO","Transiciones de un ion d³ axial","Diagrama de Tanabe–Sugano para d⁵","Niveles y transiciones de un ion d⁵ cúbico","Fe³⁺ en SrTiO₃","Mn²⁺ en MgO","Desdoblamiento tetragonal débil de d⁵","Desdoblamiento tetragonal fuerte de d⁵","Distorsión trigonal de un ion d¹"
   ];
   const figUnit = n => n===1?"11-3":n<=6?"11-5":n<=9?"11-7":n===10?"11-7a":n<=18?"11-7b":n<=24?"11-8":"problemas";
-  const figFile = n => "../figures_cap11/fig_11_"+n+".png";
+  const figFile = n => "figures_cap11/fig_11_"+n+".png";
   let current, previousFocus;
   const main = $("#contenido");
   const folio = $("#folio");

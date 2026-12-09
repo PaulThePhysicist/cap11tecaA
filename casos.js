@@ -2,7 +2,7 @@
 (() => {
   'use strict';
   const ge = 2.0023, muGHz = 13.99624555, cGHz = 29.9792458;
-  const figure = n => '../figures_cap11/fig_11_' + n + '.png';
+  const figure = n => 'figures_cap11/fig_11_' + n + '.png';
   const ref = (section, id, title) => '<a href="#' + section + '/' + id + '">' + title + '</a>';
   const eq = (section, id) => ref(section, 'eq-11-' + id, 'Ec. 11-' + id);
   const fmt = (n, digits = 2) => n.toLocaleString('es-CO', {minimumFractionDigits: digits, maximumFractionDigits: digits});

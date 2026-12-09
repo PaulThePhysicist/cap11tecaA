@@ -1,7 +1,7 @@
 /* Demostraciones autónomas de las secciones 11-1, 11-2 y 11-6. */
 (() => {
   "use strict";
-  const source = "../capitulos_pdf/11_Capitulo_11_Transition_Metal_Ions_I.pdf";
+  const source = "capitulos_pdf/11_Capitulo_11_Transition_Metal_Ions_I.pdf";
   const ge = 2.00232;
   const muBoverH = 13.996245; // MHz/mT
   const original = (page, label) => '<a class="esp-source" href="'+source+'#page='+(page-257)+'" target="_blank" rel="noopener">'+label+' ↗</a>';

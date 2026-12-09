@@ -14,9 +14,9 @@
   const eqRef = (sec,num) => '<a href="#'+sec+'/eq-11-'+num+'">Ec. (11-'+num+')</a>';
   const secRef = (sec,label) => '<a href="#'+sec+'">'+(label||'Sección '+sec)+'</a>';
   const figRef = (sec,n) => '<a href="#'+sec+'/fig-11-'+n+'">Fig. 11-'+n+'</a>';
-  const original = '../capitulos_pdf/11_Capitulo_11_Transition_Metal_Ions_I.pdf';
+  const original = 'capitulos_pdf/11_Capitulo_11_Transition_Metal_Ions_I.pdf';
   const pdfLink = (file,page,title) => '<a target="_blank" rel="noopener" href="'+file+'#page='+page+'">'+title+'</a>';
-  const appendix = (file,page,title) => pdfLink('../capitulos_pdf/'+file+'.pdf',page,title);
+  const appendix = (file,page,title) => pdfLink('capitulos_pdf/'+file+'.pdf',page,title);
   const table1 = '<a href="#11-1/tabla-11-1">Tabla 11-1</a>';
   const adj = frac('λ','δ');
   const H0 = 'H′';
@@ -58,7 +58,7 @@
      refs:[secRef('11-6'),secRef('11-7a'),figRef('11-5',4)]},
     {title:'Distorsión trigonal y tensor g', page:311,
      body:'<p>La figura 11-25 muestra las energías y las funciones de onda de un ion 3d¹ en un campo octaédrico con distorsión trigonal. Deduce '+gp+' y '+gt+' y demuestra que se obtienen las mismas expresiones que para la distorsión tetragonal, al despreciar los términos en Δ<sup>−1</sup>.</p>'+eq(gp+' ≅ '+ge,gt+' ≅ '+ge+' − '+frac('2λ','δ'))+
-       '<figure id="fig-11-25"><a href="../figures_cap11/fig_11_25.png" target="_blank" rel="noopener"><img alt="Diagrama original del ion libre, su triplete y doblete octaédricos y la separación trigonal δ. Incluye las funciones de onda y la diagonal Z del cubo." src="../figures_cap11/fig_11_25.png"></a><figcaption><strong>Figura 11-25.</strong> Desdoblamiento de las energías de un ion 3d¹ octaédrico con distorsión trigonal. El eje trigonal es una diagonal del cuerpo del cubo circunscrito. Pulsa la figura para ampliarla.</figcaption></figure>',
+       '<figure id="fig-11-25"><a href="figures_cap11/fig_11_25.png" target="_blank" rel="noopener"><img alt="Diagrama original del ion libre, su triplete y doblete octaédricos y la separación trigonal δ. Incluye las funciones de onda y la diagonal Z del cubo." src="figures_cap11/fig_11_25.png"></a><figcaption><strong>Figura 11-25.</strong> Desdoblamiento de las energías de un ion 3d¹ octaédrico con distorsión trigonal. El eje trigonal es una diagonal del cuerpo del cubo circunscrito. Pulsa la figura para ampliarla.</figcaption></figure>',
      hint:'Cuantiza el momento angular sobre la diagonal trigonal Z. Identifica qué componentes de los estados excitados conecta L̂x con ∣0⟩ y qué denominador de energía conserva el enunciado.',
      refs:[secRef('11-6'),figRef('11-5',4)]},
     {title:'De los tensores g y D a D y E', page:311,
